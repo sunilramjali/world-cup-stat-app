@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "source_season": "2025-26",
+  "generated_at": "2026-06-16T00:00:00Z",
+  "players": [
+    {
+      "player_id": "fbref:e342ad68",
+      "player_name": "Example Forward",
+      "club_team": "Example FC",
+      "national_team": "Exampleland",
+      "position": "FW",
+      "age": 27,
+      "matches_played": 31,
+      "minutes_played": 2540,
+      "goals_per90": 0.71,
+      "assists_per90": 0.22,
+      "shots_per90": 3.4,
+      "shots_on_target_per90": 1.5,
+      "fouls_committed_per90": 1.1,
+      "yellow_per90": 0.18,
+      "red_per90": 0.01,
+      "tackles_per90": 0.6,
+      "fouls_drawn_per90": 1.8,
+      "shot_accuracy_pct": 44.1,
+      "goals_raw": 20,
+      "assists_raw": 6,
+      "sample_confidence": "high"
+    },
+    {
+      "player_id": "fbref:0000gk00",
+      "player_name": "Example Keeper",
+      "club_team": "Example FC",
+      "national_team": "Exampleland",
+      "position": "GK",
+      "age": 30,
+      "matches_played": 28,
+      "minutes_played": 2520,
+      "goals_per90": 0.0,
+      "assists_per90": 0.0,
+      "shots_per90": 0.0,
+      "shots_on_target_per90": 0.0,
+      "fouls_committed_per90": 0.07,
+      "yellow_per90": 0.07,
+      "red_per90": 0.0,
+      "tackles_per90": 0.04,
+      "fouls_drawn_per90": 0.1,
+      "shot_accuracy_pct": null,
+      "goals_raw": 0,
+      "assists_raw": 0,
+      "sample_confidence": "high"
+    }
+  ]
+}
